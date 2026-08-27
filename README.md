@@ -7,7 +7,7 @@ into teaching units that follow the research workflow: each unit first states th
 formulas, then gives code you can run.
 
 **Sister repository**: this study extends
-[tactical-cash-reserve-backtest](https://github.com/JeromeNTUST/tactical-cash-reserve-backtest)
+[tactical-cash-reserve-backtest](https://github.com/jerome-maker/tactical-cash-reserve-backtest)
 (the formal submitted manuscript, which follows industry convention by fixing most parameters ex
 ante and running a sensitivity analysis on the cash allocation ratio alone). This repository does
 the opposite: it grid-searches all five parameters, then validates the robustness of the result with
